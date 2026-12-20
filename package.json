@@ -1,0 +1,16 @@
+{
+  "name": "orbitpay",
+  "version": "1.0.0",
+  "description": "OrbitPay invoice links on Stellar testnet",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.3.0"
+  },
+  "type": "module"
+}
